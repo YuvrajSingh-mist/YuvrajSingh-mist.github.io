@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Yuvraj Singh GitHub Pages",
+  "name_for_model": "yuvrajsingh_gh_pages",
+  "description_for_human": "GitHub Pages hub for Yuvraj Singh's open-source AI benchmarks and systems projects.",
+  "description_for_model": "Index of GitHub Pages project sites (ASCIITermDraw-Bench, smoltorrent) and flagship links to yuvrajsingh.io.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://yuvrajsingh-mist.github.io/openapi.json"
+  },
+  "logo_url": "https://yuvrajsingh.io/images/logo.png",
+  "contact_email": "yuvraj.mist@gmail.com",
+  "legal_info_url": "https://yuvrajsingh-mist.github.io/privacy.html"
+}

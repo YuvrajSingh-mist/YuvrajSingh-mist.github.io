@@ -1,0 +1,23 @@
+{
+  "name": "Yuvraj Singh GitHub Pages Hub",
+  "description": "Static hub for Yuvraj Singh's GitHub Pages open-source projects.",
+  "url": "https://yuvrajsingh-mist.github.io",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Yuvraj Singh",
+    "url": "https://yuvrajsingh.io/"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/markdown", "text/plain"],
+  "skills": [
+    {
+      "id": "list_gh_pages",
+      "name": "Browse GitHub Pages projects",
+      "description": "Discover ASCIITermDraw-Bench, smoltorrent, and links to yuvrajsingh.io."
+    }
+  ]
+}

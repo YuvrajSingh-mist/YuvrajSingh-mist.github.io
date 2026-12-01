@@ -1,0 +1,19 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://yuvrajsingh-mist.github.io/",
+      "service-desc": [
+        {
+          "href": "https://yuvrajsingh-mist.github.io/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://yuvrajsingh-mist.github.io/auth.md",
+          "type": "text/markdown"
+        }
+      ]
+    }
+  ]
+}

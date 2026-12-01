@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "name": "Yuvraj Singh GitHub Pages Hub",
+  "description": "Static GitHub Pages hub for ASCIITermDraw-Bench and smoltorrent.",
+  "url": "https://yuvrajsingh-mist.github.io",
+  "openapi": "https://yuvrajsingh-mist.github.io/openapi.json",
+  "auth": {
+    "type": "none",
+    "guide": "https://yuvrajsingh-mist.github.io/auth.md"
+  }
+}

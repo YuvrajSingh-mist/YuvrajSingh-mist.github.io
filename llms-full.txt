@@ -1,0 +1,27 @@
+# Yuvraj Singh GitHub Pages Hub - Full Digest
+
+> Index of GitHub Pages project sites maintained by Yuvraj Singh, linking to yuvrajsingh.io.
+
+Canonical URL: https://yuvrajsingh-mist.github.io/
+Main Portfolio: https://yuvrajsingh.io/
+GitHub: https://github.com/YuvrajSingh-mist
+Hugging Face: https://huggingface.co/YuvrajSingh9886
+
+## Hosted Project Sites
+
+### ASCIITermDraw-Bench
+- URL: https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/
+- Description: 80-task benchmark evaluating how well LLMs and VLMs generate and edit structured ASCII diagrams in plain text across box layouts, network topology, diagram editing, and software architecture.
+
+### smoltorrent
+- URL: https://yuvrajsingh-mist.github.io/smoltorrent/
+- Description: Minimalist BitTorrent protocol client built from scratch for learning peer-to-peer networking.
+
+## Related Flagship Sites
+
+- https://yuvrajsingh.io/
+- https://www.neatrl.com/
+- https://smolcluster.com/
+- https://papercase.dev/
+- https://androidlife-website.vercel.app/
+- https://smolperfleaderboard.vercel.app/

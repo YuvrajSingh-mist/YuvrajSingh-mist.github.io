@@ -1,0 +1,29 @@
+{
+  "version": "0.91",
+  "name": "Yuvraj Singh GitHub Pages Hub",
+  "description": "GitHub Pages hub for Yuvraj Singh's open-source AI benchmarks and systems projects.",
+  "url": "https://yuvrajsingh-mist.github.io",
+  "authentication": {
+    "type": "none",
+    "docs": "https://yuvrajsingh-mist.github.io/auth.md"
+  },
+  "discovery": {
+    "llms_txt": "https://yuvrajsingh-mist.github.io/llms.txt",
+    "llms_full_txt": "https://yuvrajsingh-mist.github.io/llms-full.txt",
+    "sitemap_xml": "https://yuvrajsingh-mist.github.io/sitemap.xml",
+    "sitemap_json": "https://yuvrajsingh-mist.github.io/.well-known/sitemap.json",
+    "rss_feed": "https://yuvrajsingh-mist.github.io/feed.xml",
+    "markdown_twin": "https://yuvrajsingh-mist.github.io/index.md"
+  },
+  "interfaces": {
+    "openapi": "https://yuvrajsingh-mist.github.io/openapi.json",
+    "api_catalog": "https://yuvrajsingh-mist.github.io/.well-known/api-catalog"
+  },
+  "policies": {
+    "robots_txt": "https://yuvrajsingh-mist.github.io/robots.txt",
+    "agents_txt": "https://yuvrajsingh-mist.github.io/agents.txt",
+    "terms_of_use": "https://yuvrajsingh-mist.github.io/terms-of-use.md",
+    "tdmrep": "https://yuvrajsingh-mist.github.io/.well-known/tdmrep.json",
+    "security_txt": "https://yuvrajsingh-mist.github.io/.well-known/security.txt"
+  }
+}

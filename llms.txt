@@ -1,0 +1,25 @@
+# Yuvraj Singh GitHub Pages Hub
+
+> GitHub Pages hub for Yuvraj Singh's open-source AI benchmarks and systems projects. Main portfolio: https://yuvrajsingh.io/
+
+## GitHub Pages Projects
+
+- [ASCIITermDraw-Bench](https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/): 80-task benchmark evaluating LLM and VLM ASCII diagram generation and image-conditioned editing.
+- [smoltorrent](https://yuvrajsingh-mist.github.io/smoltorrent/): Minimalist BitTorrent protocol client implemented from scratch.
+
+## Main Portfolio & Flagship Sites
+
+- [Yuvraj Singh Portfolio](https://yuvrajsingh.io/)
+- [NeatRL](https://www.neatrl.com/)
+- [smolcluster](https://smolcluster.com/)
+- [PaperCase](https://papercase.dev/)
+- [AndroidLife](https://androidlife-website.vercel.app/)
+- [SmolPerfLeaderboard](https://smolperfleaderboard.vercel.app/)
+
+## Machine Interfaces
+
+- [Full Digest](https://yuvrajsingh-mist.github.io/llms-full.txt)
+- [Markdown Home](https://yuvrajsingh-mist.github.io/index.md)
+- [OpenAPI 3.1 Spec](https://yuvrajsingh-mist.github.io/openapi.json)
+- [RSS Feed](https://yuvrajsingh-mist.github.io/feed.xml)
+- [Sitemap](https://yuvrajsingh-mist.github.io/sitemap.xml)

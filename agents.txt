@@ -1,0 +1,13 @@
+# agents.txt for yuvrajsingh-mist.github.io
+User-agent: *
+Allow: /
+Allow: /ASCIITermDraw-Benchmark/
+Allow: /smoltorrent/
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /index.md
+Allow: /openapi.json
+Allow: /feed.xml
+
+Contact: mailto:yuvraj.mist@gmail.com
+Terms: https://yuvrajsingh-mist.github.io/terms-of-use.md

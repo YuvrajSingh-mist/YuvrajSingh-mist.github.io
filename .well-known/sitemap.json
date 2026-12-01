@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "site": "https://yuvrajsingh-mist.github.io/",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "urls": [
+    { "loc": "https://yuvrajsingh-mist.github.io/", "changefreq": "monthly", "priority": 1.0 },
+    { "loc": "https://yuvrajsingh-mist.github.io/ASCIITermDraw-Benchmark/", "changefreq": "weekly", "priority": 0.9 },
+    { "loc": "https://yuvrajsingh-mist.github.io/smoltorrent/", "changefreq": "monthly", "priority": 0.8 },
+    { "loc": "https://yuvrajsingh-mist.github.io/privacy.html", "changefreq": "yearly", "priority": 0.3 }
+  ]
+}

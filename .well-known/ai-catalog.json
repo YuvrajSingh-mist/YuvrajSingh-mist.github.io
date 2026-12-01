@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "provider": {
+    "name": "Yuvraj Singh",
+    "url": "https://yuvrajsingh.io/",
+    "contact": "mailto:yuvraj.mist@gmail.com"
+  },
+  "services": [
+    {
+      "id": "gh-pages-hub",
+      "type": "openapi",
+      "name": "Yuvraj Singh GitHub Pages Hub",
+      "description": "Index of GitHub Pages open-source projects by Yuvraj Singh.",
+      "spec_url": "https://yuvrajsingh-mist.github.io/openapi.json",
+      "auth": "none"
+    }
+  ]
+}

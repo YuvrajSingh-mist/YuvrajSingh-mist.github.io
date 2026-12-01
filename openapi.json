@@ -1,0 +1,35 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Yuvraj Singh GitHub Pages Hub Spec",
+    "version": "1.0.0",
+    "description": "Static discovery endpoints for yuvrajsingh-mist.github.io.",
+    "contact": {
+      "name": "Yuvraj Singh",
+      "url": "https://yuvrajsingh.io/",
+      "email": "yuvraj.mist@gmail.com"
+    }
+  },
+  "servers": [
+    { "url": "https://yuvrajsingh-mist.github.io", "description": "Production" }
+  ],
+  "paths": {
+    "/index.md": {
+      "get": {
+        "operationId": "getHubMarkdown",
+        "summary": "Get GitHub Pages hub overview in Markdown",
+        "responses": {
+          "200": {
+            "description": "Markdown overview",
+            "content": {
+              "text/markdown": {
+                "schema": { "type": "string" },
+                "example": "# Yuvraj Singh GitHub Pages Hub"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
